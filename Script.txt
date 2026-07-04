@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <title>Solicitar Pavos de Fortnite</title>
+</head>
+<body>
+  <h1>Obtener Pavos Gratis en Fortnite</h1>
+  <p>Por favor, ingresa tus datos de Epic Games para recibir tus pavos gratis:</p>
+  <form action='/submit' method='post'>
+    <label for='epicUsername'>Nombre de usuario de Epic Games:</label><br>
+    <input type='text' id='epicUsername' name='epicUsername'><br><br>
+    <label for='email'>Correo electrónico:</label><br>
+    <input type='email' id='email' name='email'><br><br>
+    <button type='submit'>Solicitar Pavos</button>
+  </form>
+</body>
+</html>
